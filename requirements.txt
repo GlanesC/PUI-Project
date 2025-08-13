@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+ultralytics
+deepface
+pillow
+numpy
+imgaug
+scikit-learn
+matplotlib
+joblib
